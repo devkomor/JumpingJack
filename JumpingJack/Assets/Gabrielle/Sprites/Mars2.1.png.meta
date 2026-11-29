@@ -1,0 +1,918 @@
+fileFormatVersion: 2
+guid: ff7a87e69def84b1899e4c77e1715503
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8743490006146073869
+    second: Mars2.1_0
+  - first:
+      213: 8957596422284480913
+    second: Mars2.1_1
+  - first:
+      213: -9071521021814213746
+    second: Mars2.1_2
+  - first:
+      213: -8273286834122410443
+    second: Mars2.1_3
+  - first:
+      213: 6693305779873499509
+    second: Mars2.1_4
+  - first:
+      213: -3506298468216659668
+    second: Mars2.1_5
+  - first:
+      213: 3736892280184263787
+    second: Mars2.1_6
+  - first:
+      213: -6126725846890584466
+    second: Mars2.1_7
+  - first:
+      213: -7757800522715230508
+    second: Mars2.1_8
+  - first:
+      213: 7359392335380834425
+    second: Mars2.1_9
+  - first:
+      213: -7994396625195243080
+    second: Mars2.1_10
+  - first:
+      213: -2893743432037532256
+    second: Mars2.1_11
+  - first:
+      213: 5456580345872135541
+    second: Mars2.1_12
+  - first:
+      213: -74627991587817563
+    second: Mars2.1_13
+  - first:
+      213: 7767802183205269028
+    second: Mars2.1_14
+  - first:
+      213: -481365087091330346
+    second: Mars2.1_15
+  - first:
+      213: 8737164024240333721
+    second: Mars2.1_16
+  - first:
+      213: -8009614868073700634
+    second: Mars2.1_17
+  - first:
+      213: -7078168697804097768
+    second: Mars2.1_18
+  - first:
+      213: 955325794825244221
+    second: Mars2.1_19
+  - first:
+      213: -5332324577958896348
+    second: Mars2.1_20
+  - first:
+      213: -2809994227082314653
+    second: Mars2.1_21
+  - first:
+      213: 2055479565517223011
+    second: Mars2.1_22
+  - first:
+      213: -422437416248148707
+    second: Mars2.1_23
+  - first:
+      213: 5949349983967039392
+    second: Mars2.1_24
+  - first:
+      213: -7877630717339628879
+    second: Mars2.1_25
+  - first:
+      213: -4463619062997596157
+    second: Mars2.1_26
+  - first:
+      213: -6670149102791349644
+    second: Mars2.1_27
+  - first:
+      213: -7757108250788293256
+    second: Mars2.1_28
+  - first:
+      213: -834947792135187647
+    second: Mars2.1_29
+  - first:
+      213: -4471328612185839388
+    second: Mars2.1_30
+  - first:
+      213: -1831142921655187261
+    second: Mars2.1_31
+  - first:
+      213: -4711954460989727132
+    second: Mars2.1_32
+  - first:
+      213: 4736590265103143056
+    second: Mars2.1_33
+  - first:
+      213: 1700617900938657254
+    second: Mars2.1_34
+  - first:
+      213: -6080382830469629676
+    second: Mars2.1_35
+  - first:
+      213: -1050288518554746897
+    second: Mars2.1_36
+  - first:
+      213: 2524201532121995007
+    second: Mars2.1_37
+  - first:
+      213: 6531872463609230443
+    second: Mars2.1_38
+  - first:
+      213: 3621583400266493287
+    second: Mars2.1_39
+  - first:
+      213: -1733424460177617331
+    second: Mars2.1_40
+  - first:
+      213: 2215935115808146819
+    second: Mars2.1_41
+  - first:
+      213: -2575554778289615154
+    second: Mars2.1_42
+  - first:
+      213: -6878893151416049699
+    second: Mars2.1_43
+  - first:
+      213: -8819617174697028496
+    second: Mars2.1_44
+  - first:
+      213: 3092286146298610922
+    second: Mars2.1_45
+  - first:
+      213: -8307988444559440851
+    second: Mars2.1_46
+  - first:
+      213: -4211355452968823952
+    second: Mars2.1_47
+  - first:
+      213: 2526702730734077799
+    second: Mars2.1_48
+  - first:
+      213: 1513103381534214281
+    second: Mars2.1_49
+  - first:
+      213: -476165422367869774
+    second: Mars2.1_50
+  - first:
+      213: -6803013427089928834
+    second: Mars2.1_51
+  - first:
+      213: 5642741037384625205
+    second: Mars2.1_52
+  - first:
+      213: -8253075000166748959
+    second: Mars2.1_53
+  - first:
+      213: -8073989335901414992
+    second: Mars2.1_54
+  - first:
+      213: 2528944532323377744
+    second: Mars2.1_55
+  - first:
+      213: -1781228203110152236
+    second: Mars2.1_56
+  - first:
+      213: -1801153363510186557
+    second: Mars2.1_57
+  - first:
+      213: 4295965198945002341
+    second: Mars2.1_58
+  - first:
+      213: 1791305046873605454
+    second: Mars2.1_59
+  - first:
+      213: -2664131951392840657
+    second: Mars2.1_60
+  - first:
+      213: 8889879946028624754
+    second: Mars2.1_61
+  - first:
+      213: -753466149289417412
+    second: Mars2.1_62
+  - first:
+      213: -560826405208141351
+    second: Mars2.1_63
+  - first:
+      213: 2477592627060090037
+    second: Mars2.1_64
+  - first:
+      213: 2897933565859392887
+    second: Mars2.1_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mars2.1_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1920
+        width: 368
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05c389e5dd175970800000000000000
+      internalID: 8743490006146073869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_1
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1920
+        width: 382
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19193979c76cf4c70800000000000000
+      internalID: 8957596422284480913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_2
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 1920
+        width: 378
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83764291bb7b1280800000000000000
+      internalID: -9071521021814213746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_3
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1920
+        width: 375
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536b73745716f2d80800000000000000
+      internalID: -8273286834122410443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_4
+      rect:
+        serializedVersion: 2
+        x: 2172
+        y: 1920
+        width: 375
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579cd66e42663ec50800000000000000
+      internalID: 6693305779873499509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1440
+        width: 362
+        height: 438
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21237dce10275fc0800000000000000
+      internalID: -3506298468216659668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_6
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 1440
+        width: 347
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64584cdabb1cd330800000000000000
+      internalID: 3736892280184263787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_7
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1440
+        width: 347
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66e1e39d4f79faa0800000000000000
+      internalID: -6126725846890584466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_8
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1440
+        width: 360
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de0835f681c65490800000000000000
+      internalID: -7757800522715230508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_9
+      rect:
+        serializedVersion: 2
+        x: 2173
+        y: 1440
+        width: 383
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9786b195650d12660800000000000000
+      internalID: 7359392335380834425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_10
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 960
+        width: 345
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9e7a120a23e0190800000000000000
+      internalID: -7994396625195243080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_11
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 960
+        width: 372
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad78462eab57d7d0800000000000000
+      internalID: -2893743432037532256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_12
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 960
+        width: 372
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57536141aeaa9bb40800000000000000
+      internalID: 5456580345872135541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_13
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 960
+        width: 362
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a77b1fac3ed6fef0800000000000000
+      internalID: -74627991587817563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_14
+      rect:
+        serializedVersion: 2
+        x: 2186
+        y: 960
+        width: 355
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e24771ee6cccb60800000000000000
+      internalID: 7767802183205269028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_15
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 480
+        width: 362
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d275a0f009d159f0800000000000000
+      internalID: -481365087091330346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_16
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 480
+        width: 365
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993ea297364a04970800000000000000
+      internalID: 8737164024240333721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_17
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 480
+        width: 341
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2a7c8d6b128d090800000000000000
+      internalID: -8009614868073700634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_18
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 480
+        width: 352
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817f813321b45cd90800000000000000
+      internalID: -7078168697804097768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_19
+      rect:
+        serializedVersion: 2
+        x: 2153
+        y: 483
+        width: 443
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e8355bfbff14d00800000000000000
+      internalID: 955325794825244221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_20
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 362
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ddca75c07cff5b0800000000000000
+      internalID: -5332324577958896348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_21
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 375
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c3cd17325e009d0800000000000000
+      internalID: -2809994227082314653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_22
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 0
+        width: 382
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3647ab146c7868c10800000000000000
+      internalID: 2055479565517223011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_23
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 0
+        width: 369
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1df1b87863332af0800000000000000
+      internalID: -422437416248148707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mars2.1_24
+      rect:
+        serializedVersion: 2
+        x: 2189
+        y: 14
+        width: 365
+        height: 405
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afc4d61a46509250800000000000000
+      internalID: 5949349983967039392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aa4dd1a858b86405392a99ad41b68533
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":528.0,"y":480.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Mars2.1_0: 8743490006146073869
+      Mars2.1_1: 8957596422284480913
+      Mars2.1_10: -7994396625195243080
+      Mars2.1_11: -2893743432037532256
+      Mars2.1_12: 5456580345872135541
+      Mars2.1_13: -74627991587817563
+      Mars2.1_14: 7767802183205269028
+      Mars2.1_15: -481365087091330346
+      Mars2.1_16: 8737164024240333721
+      Mars2.1_17: -8009614868073700634
+      Mars2.1_18: -7078168697804097768
+      Mars2.1_19: 955325794825244221
+      Mars2.1_2: -9071521021814213746
+      Mars2.1_20: -5332324577958896348
+      Mars2.1_21: -2809994227082314653
+      Mars2.1_22: 2055479565517223011
+      Mars2.1_23: -422437416248148707
+      Mars2.1_24: 5949349983967039392
+      Mars2.1_3: -8273286834122410443
+      Mars2.1_4: 6693305779873499509
+      Mars2.1_5: -3506298468216659668
+      Mars2.1_6: 3736892280184263787
+      Mars2.1_7: -6126725846890584466
+      Mars2.1_8: -7757800522715230508
+      Mars2.1_9: 7359392335380834425
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
