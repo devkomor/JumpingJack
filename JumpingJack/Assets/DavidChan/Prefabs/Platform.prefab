@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: -6662332620062556112, guid: 9ee98f3da21ba794fbd488126bce0d28, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -131,8 +131,8 @@ EdgeCollider2D:
   m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
   m_Points:
-  - {x: -0.49999997, y: 0.4925614}
-  - {x: 0.49999997, y: 0.49256188}
+  - {x: -0.5672656, y: 0.030333966}
+  - {x: 0.53363264, y: 0.048112396}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
@@ -149,7 +149,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73b272ca8221ca64fbfe5c226d7a49de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlatformBounce
-  JumpForce: 10
+  JumpForce: 4
 --- !u!95 &6373850335283923384
 Animator:
   serializedVersion: 7

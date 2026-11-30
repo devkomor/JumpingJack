@@ -134,7 +134,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.64, y: 2.4002345}
+    oldSize: {x: 1.32, y: 1.2001172}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -216,7 +216,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d91c97198961dd3439a9db87020abdfd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BreakablePlatformTest
-  _bounceForce: 12
+  _bounceForce: 9
   _moveSpeed: 3
   _isMovingHorizontal: 0
   _isMovingVertical: 1
